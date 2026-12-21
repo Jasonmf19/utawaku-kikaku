@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-20T10:08:33+09:00",
+ "generatedAt": "2026-12-21T12:24:19+09:00",
  "songs": [
   {
    "videoId": "SeQu3gn16ls",
@@ -93,67 +93,586 @@
    "artist": "Dixie Flatline"
   },
   {
-   "videoId": null,
-   "timestamp": null,
-   "song": "ビビデバ",
-   "artist": "星街すいせい",
-   "date": "2024-05-18"
+   "videoId": "q5XpyjhmtCM",
+   "timestamp": 523,
+   "song": "忘れられないの",
+   "artist": "サカナクション"
   },
   {
-   "videoId": null,
-   "timestamp": null,
-   "song": "ヴィラン",
-   "artist": "てにをは",
-   "date": "2024-05-18"
+   "videoId": "q5XpyjhmtCM",
+   "timestamp": 938,
+   "song": "NIGHT DANCER",
+   "artist": "imase"
   },
   {
-   "videoId": null,
-   "timestamp": null,
-   "song": "夜もすがら君想ふ",
-   "artist": "TOKOTOKO(西沢さんP)",
-   "date": "2024-05-18"
+   "videoId": "q5XpyjhmtCM",
+   "timestamp": 1334,
+   "song": "花に亡霊",
+   "artist": "ヨルシカ"
   },
   {
-   "videoId": null,
-   "timestamp": null,
-   "song": "ボルテッカー",
-   "artist": "DECO*27",
-   "date": "2024-05-18"
+   "videoId": "q5XpyjhmtCM",
+   "timestamp": 1717,
+   "song": "地獄先生",
+   "artist": "相対性理論"
   },
   {
-   "videoId": null,
-   "timestamp": null,
-   "song": "ベノム",
-   "artist": "かいりきベア",
-   "date": "2024-05-18"
+   "videoId": "q5XpyjhmtCM",
+   "timestamp": 2011,
+   "song": "愛を伝えたいだとか",
+   "artist": "あいみょん"
   },
   {
-   "videoId": null,
-   "timestamp": null,
+   "videoId": "q5XpyjhmtCM",
+   "timestamp": 2561,
+   "song": "寝・逃・げでリセット!",
+   "artist": "柊つかさ(CV:福原香織)"
+  },
+  {
+   "videoId": "q5XpyjhmtCM",
+   "timestamp": 3000,
+   "song": "群青",
+   "artist": "YOASOBI"
+  },
+  {
+   "videoId": "q5XpyjhmtCM",
+   "timestamp": 3395,
+   "song": "お勉強しといてよ",
+   "artist": "ずっと真夜中でいいのに。"
+  },
+  {
+   "videoId": "q5XpyjhmtCM",
+   "timestamp": 3773,
+   "song": "死んでしまったのだろうか",
+   "artist": "Guiano"
+  },
+  {
+   "videoId": "q5XpyjhmtCM",
+   "timestamp": 4190,
+   "song": "What 'bout my star?",
+   "artist": "シェリル・ノーム starring May'n"
+  },
+  {
+   "videoId": "q5XpyjhmtCM",
+   "timestamp": 4548,
+   "song": "同じ夜",
+   "artist": "椎名林檎"
+  },
+  {
+   "videoId": "q5XpyjhmtCM",
+   "timestamp": 4896,
+   "song": "オレンジ",
+   "artist": "逢坂大河(CV:釘宮理恵), 櫛枝実乃梨(CV:堀江由衣), 川嶋亜美(CV:喜多村英梨)"
+  },
+  {
+   "videoId": "q5XpyjhmtCM",
+   "timestamp": 5613,
+   "song": "水星",
+   "artist": "ラブリーサマーちゃん"
+  },
+  {
+   "videoId": "idVCY__eaNM",
+   "timestamp": 233,
+   "song": "雨とカプチーノ",
+   "artist": "ヨルシカ"
+  },
+  {
+   "videoId": "idVCY__eaNM",
+   "timestamp": 579,
+   "song": "逃亡",
+   "artist": "ヨルシカ"
+  },
+  {
+   "videoId": "idVCY__eaNM",
+   "timestamp": 880,
+   "song": "ネイティブダンサー",
+   "artist": "サカナクション"
+  },
+  {
+   "videoId": "idVCY__eaNM",
+   "timestamp": 1154,
+   "song": "忘れられないの",
+   "artist": "サカナクション"
+  },
+  {
+   "videoId": "idVCY__eaNM",
+   "timestamp": 1426,
+   "song": "traveling",
+   "artist": "宇多田ヒカル"
+  },
+  {
+   "videoId": "idVCY__eaNM",
+   "timestamp": 1749,
+   "song": "修羅場",
+   "artist": "東京事変"
+  },
+  {
+   "videoId": "idVCY__eaNM",
+   "timestamp": 2021,
+   "song": "丸の内サディスティック",
+   "artist": "椎名林檎"
+  },
+  {
+   "videoId": "idVCY__eaNM",
+   "timestamp": 2262,
+   "song": "地獄先生",
+   "artist": "相対性理論"
+  },
+  {
+   "videoId": "idVCY__eaNM",
+   "timestamp": 2472,
+   "song": "さわやか会社員",
+   "artist": "相対性理論"
+  },
+  {
+   "videoId": "idVCY__eaNM",
+   "timestamp": 2798,
+   "song": "水星",
+   "artist": "ラブリーサマーちゃん"
+  },
+  {
+   "videoId": "idVCY__eaNM",
+   "timestamp": 3090,
+   "song": "Swallowtail Butterfly 〜あいのうた〜",
+   "artist": "YEN TOWN BAND"
+  },
+  {
+   "videoId": "idVCY__eaNM",
+   "timestamp": 3397,
+   "song": "NIGHT DANCER",
+   "artist": "imase"
+  },
+  {
+   "videoId": "idVCY__eaNM",
+   "timestamp": 3701,
+   "song": "寝・逃・げでリセット!",
+   "artist": "柊つかさ(CV:福原香織)"
+  },
+  {
+   "videoId": "dOumQBFhQL8",
+   "timestamp": 401,
+   "song": "ray",
+   "artist": "BUMP OF CHICKEN"
+  },
+  {
+   "videoId": "dOumQBFhQL8",
+   "timestamp": 735,
+   "song": "アカシア",
+   "artist": "BUMP OF CHICKEN"
+  },
+  {
+   "videoId": "dOumQBFhQL8",
+   "timestamp": 1078,
+   "song": "逃亡",
+   "artist": "ヨルシカ"
+  },
+  {
+   "videoId": "dOumQBFhQL8",
+   "timestamp": 1425,
+   "song": "修羅場",
+   "artist": "東京事変"
+  },
+  {
+   "videoId": "dOumQBFhQL8",
+   "timestamp": 1701,
+   "song": "本能",
+   "artist": "椎名林檎"
+  },
+  {
+   "videoId": "dOumQBFhQL8",
+   "timestamp": 2014,
+   "song": "神っぽいな",
+   "artist": "ピノキオピー"
+  },
+  {
+   "videoId": "dOumQBFhQL8",
+   "timestamp": 2650,
+   "song": "マーシャル・マキシマイザー",
+   "artist": "柊マグネタイト"
+  },
+  {
+   "videoId": "dOumQBFhQL8",
+   "timestamp": 2928,
+   "song": "新宝島",
+   "artist": "サカナクション"
+  },
+  {
+   "videoId": "dOumQBFhQL8",
+   "timestamp": 3382,
+   "song": "SEVENTH HEAVEN",
+   "artist": "セブンスシスターズ"
+  },
+  {
+   "videoId": "dOumQBFhQL8",
+   "timestamp": 3735,
+   "song": "フォニイ",
+   "artist": "ツミキ"
+  },
+  {
+   "videoId": "dOumQBFhQL8",
+   "timestamp": 4252,
+   "song": "コネクト",
+   "artist": "ClariS"
+  },
+  {
+   "videoId": "dOumQBFhQL8",
+   "timestamp": 4748,
+   "song": "私は最強",
+   "artist": "Ado"
+  },
+  {
+   "videoId": "dOumQBFhQL8",
+   "timestamp": 5176,
+   "song": "第六感",
+   "artist": "Reol"
+  },
+  {
+   "videoId": "dOumQBFhQL8",
+   "timestamp": 5535,
+   "song": "モニタリング",
+   "artist": "DECO*27"
+  },
+  {
+   "videoId": "dOumQBFhQL8",
+   "timestamp": 5955,
+   "song": "愛をこめて花束を",
+   "artist": "supercell"
+  },
+  {
+   "videoId": "dOumQBFhQL8",
+   "timestamp": 6488,
+   "song": "ray",
+   "artist": "BUMP OF CHICKEN"
+  },
+  {
+   "videoId": "dOumQBFhQL8",
+   "timestamp": 7461,
+   "song": "Mela!",
+   "artist": "緑黄色社会"
+  },
+  {
+   "videoId": "ES2EfUZQ0A0",
+   "timestamp": 508,
+   "song": "TAIDADA",
+   "artist": "ずっと真夜中でいいのに。"
+  },
+  {
+   "videoId": "ES2EfUZQ0A0",
+   "timestamp": 781,
+   "song": "八月、某、月明かり",
+   "artist": "ヨルシカ"
+  },
+  {
+   "videoId": "ES2EfUZQ0A0",
+   "timestamp": 1086,
+   "song": "心に穴が空いた",
+   "artist": "ヨルシカ"
+  },
+  {
+   "videoId": "ES2EfUZQ0A0",
+   "timestamp": 1392,
+   "song": "ray",
+   "artist": "BUMP OF CHICKEN"
+  },
+  {
+   "videoId": "ES2EfUZQ0A0",
+   "timestamp": 1723,
    "song": "シャリューゲ",
-   "artist": "*Luna",
-   "date": "2024-05-18"
+   "artist": "*Luna"
   },
   {
-   "videoId": null,
-   "timestamp": null,
-   "song": "きゅうくらりん",
-   "artist": "いよわ",
-   "date": "2024-05-18"
+   "videoId": "ES2EfUZQ0A0",
+   "timestamp": 1991,
+   "song": "ガランド",
+   "artist": "ピコン"
   },
   {
-   "videoId": null,
-   "timestamp": null,
-   "song": "Just Be Friends",
-   "artist": "Dixie Flatline",
-   "date": "2024-05-18"
+   "videoId": "ES2EfUZQ0A0",
+   "timestamp": 2216,
+   "song": "なんでもないや",
+   "artist": "RADWIMPS"
   },
   {
-   "videoId": null,
-   "timestamp": null,
-   "song": "COSMIC TIMER",
-   "artist": "MONICO",
-   "date": "2024-05-18"
+   "videoId": "ES2EfUZQ0A0",
+   "timestamp": 2760,
+   "song": "変わらないもの",
+   "artist": "奥華子"
+  },
+  {
+   "videoId": "ES2EfUZQ0A0",
+   "timestamp": 3087,
+   "song": "群青",
+   "artist": "YOASOBI"
+  },
+  {
+   "videoId": "ES2EfUZQ0A0",
+   "timestamp": 3380,
+   "song": "ナイトフィッシングイズグッド",
+   "artist": "サカナクション"
+  },
+  {
+   "videoId": "ES2EfUZQ0A0",
+   "timestamp": 4406,
+   "song": "IRIS OUT",
+   "artist": "米津玄師"
+  },
+  {
+   "videoId": "ES2EfUZQ0A0",
+   "timestamp": 4783,
+   "song": "浮気したらあかんで",
+   "artist": "コレサワ"
+  },
+  {
+   "videoId": "ES2EfUZQ0A0",
+   "timestamp": 5082,
+   "song": "愛をこめて花束を",
+   "artist": "supercell"
+  },
+  {
+   "videoId": "ES2EfUZQ0A0",
+   "timestamp": 5550,
+   "song": "ray",
+   "artist": "BUMP OF CHICKEN"
+  },
+  {
+   "videoId": "ES2EfUZQ0A0",
+   "timestamp": 5928,
+   "song": "少女レイ",
+   "artist": "みきとP"
+  },
+  {
+   "videoId": "4TAj6tMpgFA",
+   "timestamp": 263,
+   "song": "初恋サイダー",
+   "artist": "Buono!"
+  },
+  {
+   "videoId": "4TAj6tMpgFA",
+   "timestamp": 542,
+   "song": "ファンサ",
+   "artist": "mona(CV:夏川椎菜) HoneyWorks"
+  },
+  {
+   "videoId": "4TAj6tMpgFA",
+   "timestamp": 845,
+   "song": "怪獣の花唄",
+   "artist": "vaundy"
+  },
+  {
+   "videoId": "4TAj6tMpgFA",
+   "timestamp": 1122,
+   "song": "群青",
+   "artist": "YOASOBI"
+  },
+  {
+   "videoId": "4TAj6tMpgFA",
+   "timestamp": 1416,
+   "song": "夜の踊り子",
+   "artist": "サカナクション"
+  },
+  {
+   "videoId": "4TAj6tMpgFA",
+   "timestamp": 1763,
+   "song": "LOSER",
+   "artist": "米津玄師"
+  },
+  {
+   "videoId": "4TAj6tMpgFA",
+   "timestamp": 2104,
+   "song": "ダーウィン",
+   "artist": "TOOBOE"
+  },
+  {
+   "videoId": "4TAj6tMpgFA",
+   "timestamp": 2372,
+   "song": "Blue Jeans",
+   "artist": "HANA"
+  },
+  {
+   "videoId": "4TAj6tMpgFA",
+   "timestamp": 2802,
+   "song": "さよならメモリーズ",
+   "artist": "supercell"
+  },
+  {
+   "videoId": "4TAj6tMpgFA",
+   "timestamp": 3238,
+   "song": "Baby Sweet Berry Love",
+   "artist": "小倉唯"
+  },
+  {
+   "videoId": "4TAj6tMpgFA",
+   "timestamp": 3626,
+   "song": "初恋サイダー",
+   "artist": "Buono!"
+  },
+  {
+   "videoId": "4TAj6tMpgFA",
+   "timestamp": 3868,
+   "song": "ETERNAL BLAZE",
+   "artist": "水樹奈々"
+  },
+  {
+   "videoId": "4TAj6tMpgFA",
+   "timestamp": 4204,
+   "song": "スマトラ警備隊",
+   "artist": "相対性理論"
+  },
+  {
+   "videoId": "4TAj6tMpgFA",
+   "timestamp": 4466,
+   "song": "さわやか会社員",
+   "artist": "相対性理論"
+  },
+  {
+   "videoId": "4TAj6tMpgFA",
+   "timestamp": 5060,
+   "song": "夜の踊り子",
+   "artist": "サカナクション"
+  },
+  {
+   "videoId": "ovZtbvy97kw",
+   "timestamp": 714,
+   "song": "怪獣の花唄",
+   "artist": "vaundy"
+  },
+  {
+   "videoId": "ovZtbvy97kw",
+   "timestamp": 1088,
+   "song": "群青",
+   "artist": "YOASOBI"
+  },
+  {
+   "videoId": "ovZtbvy97kw",
+   "timestamp": 1569,
+   "song": "サマータイムレコード",
+   "artist": "じん"
+  },
+  {
+   "videoId": "ovZtbvy97kw",
+   "timestamp": 1960,
+   "song": "花火",
+   "artist": "aiko"
+  },
+  {
+   "videoId": "ovZtbvy97kw",
+   "timestamp": 2605,
+   "song": "閃光少女",
+   "artist": "東京事変"
+  },
+  {
+   "videoId": "ovZtbvy97kw",
+   "timestamp": 3016,
+   "song": "創聖のアクエリオン",
+   "artist": "AKINO"
+  },
+  {
+   "videoId": "ovZtbvy97kw",
+   "timestamp": 3384,
+   "song": "ビビデバ",
+   "artist": "星街すいせい"
+  },
+  {
+   "videoId": "ovZtbvy97kw",
+   "timestamp": 3673,
+   "song": "TAIDADA",
+   "artist": "ずっと真夜中でいいのに。"
+  },
+  {
+   "videoId": "ovZtbvy97kw",
+   "timestamp": 4125,
+   "song": "神っぽいな",
+   "artist": "ピノキオピー"
+  },
+  {
+   "videoId": "ovZtbvy97kw",
+   "timestamp": 4520,
+   "song": "もってけ!セーラーふく",
+   "artist": "泉こなた(CV:平野綾), 柊かがみ(CV:加藤英美里), 柊つかさ(CV:福原香織), 高良みゆき(CV:遠藤綾)"
+  },
+  {
+   "videoId": "ovZtbvy97kw",
+   "timestamp": 4842,
+   "song": "God knows...",
+   "artist": "涼宮ハルヒ(CV:平野綾)"
+  },
+  {
+   "videoId": "ovZtbvy97kw",
+   "timestamp": 5232,
+   "song": "DISCOTHEQUE",
+   "artist": "水樹奈々"
+  },
+  {
+   "videoId": "ovZtbvy97kw",
+   "timestamp": 5969,
+   "song": "IRIS OUT",
+   "artist": "米津玄師"
+  },
+  {
+   "videoId": "3OZznYF_jxQ",
+   "timestamp": 273,
+   "song": "crossing field",
+   "artist": "LISA"
+  },
+  {
+   "videoId": "3OZznYF_jxQ",
+   "timestamp": 561,
+   "song": "もうどうなってもいいや",
+   "artist": "星街すいせい"
+  },
+  {
+   "videoId": "3OZznYF_jxQ",
+   "timestamp": 868,
+   "song": "The Everlasting Guilty Crown",
+   "artist": "EGOIST"
+  },
+  {
+   "videoId": "3OZznYF_jxQ",
+   "timestamp": 1221,
+   "song": "名前のない怪物",
+   "artist": "EGOIST"
+  },
+  {
+   "videoId": "3OZznYF_jxQ",
+   "timestamp": 1623,
+   "song": "Over Soul",
+   "artist": "林原めぐみ"
+  },
+  {
+   "videoId": "3OZznYF_jxQ",
+   "timestamp": 1935,
+   "song": "甲賀忍法帖",
+   "artist": "陰陽座"
+  },
+  {
+   "videoId": "3OZznYF_jxQ",
+   "timestamp": 2383,
+   "song": "Cagayake!GIRLS",
+   "artist": "桜高軽音部"
+  },
+  {
+   "videoId": "3OZznYF_jxQ",
+   "timestamp": 2680,
+   "song": "ギー太に首ったけ",
+   "artist": "平沢唯(CV:豊崎愛生)"
+  },
+  {
+   "videoId": "3OZznYF_jxQ",
+   "timestamp": 3029,
+   "song": "明日の私に幸あれ",
+   "artist": "ナナヲアカリ"
+  },
+  {
+   "videoId": "3OZznYF_jxQ",
+   "timestamp": 3532,
+   "song": "DISCOTHEQUE",
+   "artist": "水樹奈々"
+  },
+  {
+   "videoId": "3OZznYF_jxQ",
+   "timestamp": 3911,
+   "song": "創聖のアクエリオン",
+   "artist": "AKINO"
   }
  ],
  "videos": [
@@ -161,11 +680,46 @@
    "id": "SeQu3gn16ls",
    "title": "100回後に歌が上手くなる配信【1回目】",
    "date": "2026-05-02"
+  },
+  {
+   "id": "q5XpyjhmtCM",
+   "title": "夜なのでチルい歌を聴いていきませんか【歌枠企画2回目】",
+   "date": "2026-05-03"
+  },
+  {
+   "id": "idVCY__eaNM",
+   "title": "チルい曲でまったり過ごす夜【歌枠企画3回目】",
+   "date": "2026-05-06"
+  },
+  {
+   "id": "dOumQBFhQL8",
+   "title": "沢山歌うので一緒に過ごそう【歌枠企画4回目】",
+   "date": "2026-05-08"
+  },
+  {
+   "id": "ES2EfUZQ0A0",
+   "title": "一緒に過ごそう。初見さんもぜひ🌟【歌枠企画5回目】",
+   "date": "2026-05-22"
+  },
+  {
+   "id": "4TAj6tMpgFA",
+   "title": "今週もあとちょっと～初見さんもぜひ🌟【歌枠企画6回目】",
+   "date": "2026-06-04"
+  },
+  {
+   "id": "ovZtbvy97kw",
+   "title": "まったり歌うから聴いて🫶初見さんもぜひ🌟【歌枠企画7回目】",
+   "date": "2026-06-07"
+  },
+  {
+   "id": "3OZznYF_jxQ",
+   "title": "アニソン縛りで歌う🫶同接50人耐久🌟【歌枠企画8回目】",
+   "date": "2026-06-11"
   }
  ],
  "updates": [
   {
-   "at": "2026-12-20T10:06:40+09:00",
+   "at": "2026-12-21T12:18:23+09:00",
    "text": "歌枠1回分（15曲）を登録",
    "items": [
     {
@@ -177,17 +731,89 @@
    ]
   },
   {
-   "at": "2026-12-20T10:08:33+09:00",
+   "at": "2026-12-21T12:19:17+09:00",
    "text": "歌枠を追加",
    "items": [
     {
-     "date": "2024-05-18",
-     "note": "9曲"
+     "videoId": "q5XpyjhmtCM",
+     "date": "2026-05-03",
+     "title": "夜なのでチルい歌を聴いていきませんか【歌枠企画2回目】",
+     "note": "13曲"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-21T12:20:04+09:00",
+   "text": "歌枠を追加",
+   "items": [
+    {
+     "videoId": "idVCY__eaNM",
+     "date": "2026-05-06",
+     "title": "チルい曲でまったり過ごす夜【歌枠企画3回目】",
+     "note": "13曲"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-21T12:20:54+09:00",
+   "text": "歌枠を追加",
+   "items": [
+    {
+     "videoId": "dOumQBFhQL8",
+     "date": "2026-05-08",
+     "title": "沢山歌うので一緒に過ごそう【歌枠企画4回目】",
+     "note": "17曲"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-21T12:21:44+09:00",
+   "text": "歌枠を追加",
+   "items": [
+    {
+     "videoId": "ES2EfUZQ0A0",
+     "date": "2026-05-22",
+     "title": "一緒に過ごそう。初見さんもぜひ🌟【歌枠企画5回目】",
+     "note": "15曲"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-21T12:22:30+09:00",
+   "text": "歌枠を追加",
+   "items": [
+    {
+     "videoId": "4TAj6tMpgFA",
+     "date": "2026-06-04",
+     "title": "今週もあとちょっと～初見さんもぜひ🌟【歌枠企画6回目】",
+     "note": "15曲"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-21T12:23:20+09:00",
+   "text": "歌枠を追加",
+   "items": [
+    {
+     "videoId": "ovZtbvy97kw",
+     "date": "2026-06-07",
+     "title": "まったり歌うから聴いて🫶初見さんもぜひ🌟【歌枠企画7回目】",
+     "note": "13曲"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-21T12:24:19+09:00",
+   "text": "歌枠を追加",
+   "items": [
+    {
+     "videoId": "3OZznYF_jxQ",
+     "date": "2026-06-11",
+     "title": "アニソン縛りで歌う🫶同接50人耐久🌟【歌枠企画8回目】",
+     "note": "11曲"
     }
    ]
   }
  ],
- "artistReadings": {
-  "TOKOTOKO(西沢さんP)": "とことこにしざわさんぴー"
- }
+ "artistReadings": {}
 }
